@@ -13,6 +13,9 @@ How to setup BetterRCON:
 4. Open BetterRCON
 5. Connect using your details
 Example:
+
 IP: play.memetrolls.net
+
 Port: 25575
+
 Password: BetterRCON
