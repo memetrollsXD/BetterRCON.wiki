@@ -7,6 +7,7 @@ How to setup BetterRCON:
 `rcon.port=25575`
 
 `rcon.password= <Your own password>`
+
 3. Edit these to your liking.
 4. Open BetterRCON
 5. Connect using your details
