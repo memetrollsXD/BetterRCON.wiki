@@ -4,7 +4,9 @@ How to setup BetterRCON:
 2. If not already added: Add these lines to the file:
 
 `enable-rcon=true
+
 rcon.port=25575
+
 rcon.password= <Your own password>`
 
 3. Edit these to your liking.
